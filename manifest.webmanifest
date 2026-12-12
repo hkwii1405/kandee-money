@@ -1,1 +1,24 @@
-{"name": "Kandee Money", "short_name": "Kandee", "start_url": "./index.html", "scope": "./", "display": "standalone", "background_color": "#fff7fa", "theme_color": "#fce3ee", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
+{
+  "id": "./",
+  "name": "Kandee Money",
+  "short_name": "Kandee Money",
+  "description": "Sổ thu chi của riêng mình",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff7fa",
+  "theme_color": "#f9dce9",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
